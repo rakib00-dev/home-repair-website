@@ -1,0 +1,8 @@
+{
+  "name": "Four Seasons Exteriors LLC",
+  "description": "Over 32 years of roofing, storm damage restoration, siding, windows, doors, pole barns, garages, building additions, and full interior and exterior contracting in Vanceburg, KY.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
